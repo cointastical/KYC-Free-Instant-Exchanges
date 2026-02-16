@@ -15,6 +15,7 @@ Following is a list of Instant Exchanges (also referred to as Swap services) for
 - [Exch.](https://exch.cx)
 - [BitcoinVN](https://bitcoinvn.io)
 - [Majestic Bank](https://MajesticBank.sc) <-- On-chain BTC to/from LTC, XMR. Not available in the U.S.
+- [xmrtousdc](https://xmrtousdc.xyz) <-- Non-custodial XMR to USDC (Arbitrum). No account required. Also available via [Telegram Bot](https://t.me/xmrtousdc_bot) and [API](https://xmrtousdc.xyz/openapi.json). Not available in the U.S.
 - [Coinos](https://coinos.io) ([⚡](https://www.lopp.net/lightning-information.html#desktop_wallets)) <-- Also supports swap to/from Liquid network ([🌊](https://help.blockstream.com/hc/en-us/articles/900000633526-Where-can-I-get-a-Liquid-wallet-))
 - [FixedFloat.com](https://fixedfloat.com/) ([⚡](https://www.lopp.net/lightning-information.html#desktop_wallets)) <-- Not available in the U.S.
 - [Boltz](https://boltz.exchange/) ([⚡](https://www.lopp.net/lightning-information.html#desktop_wallets)) [**Atomic Swap**]
