@@ -12,6 +12,7 @@ Following is a list of Instant Exchanges (also referred to as Swap services) for
 - [XChange.me](https://xchange.me/)
 - [SwapSwop](https://SwapSwop.io)
 - [Exolix](https://exolix.com/exchange)
+- [TrustSwap](https://trustswap.io/) <-- Non-custodial instant swap, no registration, no KYC
 - [Exch.](https://exch.cx)
 - [BitcoinVN](https://bitcoinvn.io)
 - [Majestic Bank](https://MajesticBank.sc) <-- On-chain BTC to/from LTC, XMR. Not available in the U.S.
