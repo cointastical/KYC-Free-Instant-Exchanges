@@ -36,6 +36,7 @@ Following is a list of Instant Exchanges (also referred to as Swap services) for
 
 **Compare rates to convert**
 
+- [EIDEX](https://eidex.io/screener) [For example, [BTC --> XMR](https://eidex.io/screener/btc-btc-to-xmr-xmr)]
 - [SwapZone](https://swapzone.io/) [For example, [LTC --> BTC](https://swapzone.io/?from=ltc&to=btc)]
 
 **See Also**
