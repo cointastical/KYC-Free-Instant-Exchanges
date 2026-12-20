@@ -12,6 +12,7 @@ Following is a list of Instant Exchanges (also referred to as Swap services) for
 - [XChange.me](https://xchange.me/)
 - [SwapSwop](https://SwapSwop.io)
 - [Exolix](https://exolix.com/exchange)
+- [nokycswap.app](https://nokycswap.app/) <-- Non-custodial cross-chain swaps (BTC, ETH, SOL, ZEC, LTC, DASH, PEARL/PRL, USDC, USDT across 30+ chains)
 - [Exch.](https://exch.cx)
 - [BitcoinVN](https://bitcoinvn.io)
 - [Majestic Bank](https://MajesticBank.sc) <-- On-chain BTC to/from LTC, XMR. Not available in the U.S.
